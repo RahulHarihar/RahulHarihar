@@ -4,7 +4,7 @@
 
 <br/>
 
-i build the parts nobody screenshots: multi-tenant postgres, ci/cd, backups, and ai pipelines that get **evaluated**, not vibed. currently an **ai fellowship intern at NewStreet Technologies**, bangalore.
+i build the parts nobody screenshots: multi-tenant postgres, ci/cd, backups, and ai pipelines that get **evaluated**, not vibed. currently an **ai fellow at New Street Technologies**, bengaluru, making llm agents reliable enough to trust in production.
 
 <sub>**[↗ portfolio](https://rahulharihar-portfolio.vercel.app)** · [linkedin](https://linkedin.com/in/rahulharihar-) · [x](https://x.com/iamRahul_H) · [resume](https://drive.google.com/file/d/1PXDVzzk4gY6r9zvo2BJ6ytLgrU4nvqlb/view?usp=drive_link) · [work.rahul007@gmail.com](mailto:work.rahul007@gmail.com)</sub>
 
@@ -17,16 +17,16 @@ i build the parts nobody screenshots: multi-tenant postgres, ci/cd, backups, and
 
 <table>
   <tr>
-    <td width="50%"><a href="https://rahulharihar-portfolio.vercel.app/#work"><img src="assets/caredesk.png" alt="CareDesk: clinic management system, live in production" /></a></td>
+    <td width="50%"><a href="https://rahulharihar-portfolio.vercel.app/#work"><img src="assets/caredesk.png" alt="CareDesk: clinic management system, live in production, 390 tests" /></a></td>
     <td width="50%"><a href="https://frontend-blue-three-92.vercel.app"><img src="assets/clauseai.png" alt="ClauseAI: AI contract negotiation, 0.97 F1" /></a></td>
   </tr>
   <tr>
     <td width="50%"><a href="https://kidsheartsclinic.com"><img src="assets/kidsheart.png" alt="Kids Heart Clinic website, live" /></a></td>
-    <td width="50%"><a href="https://devstrex.vercel.app"><img src="assets/devstrex.png" alt="DevStrex: developer challenge tracker" /></a></td>
+    <td width="50%"><a href="https://picnic-cards.vercel.app"><img src="assets/picniccards.png" alt="Picnic Cards: real-time multiplayer card game for 2 to 8 players, 150+ games played" /></a></td>
   </tr>
 </table>
 
-<sub>CareDesk is a private client build, so its card shows the spec. the rest are open: [ClauseAI source](https://github.com/RahulHarihar/ClasueAI) · [DevStrex source](https://github.com/RahulHarihar/devstrex)</sub>
+<sub>CareDesk is a private client build and the Picnic Cards repo is private, so their cards show the spec. [play Picnic Cards](https://picnic-cards.vercel.app) · [ClauseAI source](https://github.com/RahulHarihar/ClauseAI) · also built: [DevStrex](https://github.com/RahulHarihar/devstrex)</sub>
 
 <br/><br/>
 
@@ -35,7 +35,7 @@ i build the parts nobody screenshots: multi-tenant postgres, ci/cd, backups, and
   <img alt="(02) By the numbers" src="assets/title-numbers-light.svg" width="100%" />
 </picture>
 
-<img src="assets/numbers.png" alt="300+ tests guarding CareDesk, 0 open inbound ports, 11 tables under row-level security, 50+ pull requests reviewed" width="100%" />
+<img src="assets/numbers.png" alt="390 tests guarding CareDesk, 150+ games played on Picnic Cards, 100% LLM eval pass rate (from ~67%), 11 Postgres tables under row-level security" width="100%" />
 
 <br/><br/>
 
@@ -60,13 +60,22 @@ gitGraph
   branch caredesk
   checkout caredesk
   commit id: "db to screens"
-  commit id: "300+ tests"
+  commit id: "390 tests"
   commit id: "live in prod" type: HIGHLIGHT
   checkout main
   merge caredesk id: "freelance, shipped"
   branch newstreet
   checkout newstreet
-  commit id: "ai fellowship" type: HIGHLIGHT
+  commit id: "ai fellow"
+  checkout main
+  branch picnic-cards
+  checkout picnic-cards
+  commit id: "2-8 players, webrtc voice"
+  commit id: "150+ games played"
+  checkout main
+  merge picnic-cards id: "side project, live"
+  checkout newstreet
+  commit id: "evals ~67% to 100%" type: HIGHLIGHT
 ```
 
 <br/>
@@ -92,7 +101,7 @@ gitGraph
 **paper** · co-authored a comparative study of grid vs graph clustering algorithms, IIIE Pune, 2026<br/>
 **podiums** · led my college team to the state-level General Championship, 6 wins and 2 runner-ups<br/>
 **problem sets** · wrote the AI/ML + blockchain problem statements for a national hackathon<br/>
-**toolbox** · `TypeScript` `Python` `SQL` `React` `Node.js` `Express` `Bun` `PostgreSQL` `Prisma` `AWS` `Azure` `Cloudflare` `Vitest` `Gemini API`
+**toolbox** · `TypeScript` `Python` `SQL` `React` `Next.js` `Node.js` `Express` `Bun` `Socket.IO` `WebRTC` `PostgreSQL` `Prisma` `Redis` `AWS` `Azure` `Cloudflare` `Vitest` `RAG` `LLM evals` `Gemini API`
 
 <br/>
 
